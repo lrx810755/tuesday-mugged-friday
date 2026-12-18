@@ -1,5 +1,7 @@
 """Emit the midnight-fridge line for the make.fun entry."""
 
+# Entry length check: 257 characters against the 280-character cap.
+
 from os import environ
 from pathlib import Path
 
